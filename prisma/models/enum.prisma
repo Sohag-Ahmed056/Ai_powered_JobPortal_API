@@ -1,0 +1,19 @@
+enum UserRole {
+  ADMIN
+  RECRUITER
+  JOBSEEKER
+}
+
+enum ApplicationStatus {
+  PENDING
+  SHORTLISTED
+  INTERVIEWING
+  REJECTED
+  HIRED
+}
+
+enum InterviewStatus {
+  SCHEDULED
+  COMPLETED
+  CANCELLED
+}
